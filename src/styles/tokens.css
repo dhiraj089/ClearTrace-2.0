@@ -1,0 +1,84 @@
+/* ============================================================================
+ * ClearTrace — Centralized Enterprise Banking Design Tokens
+ * Single source of truth for colors, typography, spacing, radii, and elevation.
+ * ============================================================================ */
+
+:root {
+  /* Brand & Primary Navy */
+  --color-navy-primary: #142B45;
+  --color-navy-secondary: #294661;
+  --color-btn-primary: #142B45;
+  --color-btn-primary-hover: #203E5C;
+
+  /* Surfaces & Backgrounds */
+  --color-bg-app: #F1F5F9;
+  --color-bg-sidebar: #FFFFFF;
+  --color-bg-card: #FFFFFF;
+  --color-bg-header: #F8FAFC;
+  --color-bg-hover: #F1F5F9;
+  --color-bg-selected: #DCE8F5;
+  --color-bg-subtle: #F8FAFC;
+
+  /* Typography Colors */
+  --color-text-primary: #0F172A;
+  --color-text-secondary: #64748B;
+  --color-text-muted: #94A3B8;
+
+  /* Borders & Dividers */
+  --color-border: #D9E2EC;
+  --color-divider: #E2E8F0;
+
+  /* Semantic Risk & Status Palette */
+  --color-fraud-red: #B42318;
+  --color-fraud-red-hover: #912018;
+  --color-critical-bg: #FDE8E7;
+  --color-critical-border: #F5C2BF;
+
+  --color-high-text: #C2410C;
+  --color-high-bg: #FFF0E5;
+  --color-high-border: #FBD3B6;
+
+  --color-medium-text: #B7791F;
+  --color-medium-bg: #FFF5D6;
+  --color-medium-border: #F5DF98;
+
+  --color-success-text: #15803D;
+  --color-success-bg: #E8F5EC;
+  --color-success-border: #BBE2C6;
+
+  --color-info-text: #2563A6;
+  --color-info-bg: #E6EFFA;
+  --color-info-border: #BFD6F2;
+
+  /* Typography */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Layout Dimensions */
+  --sidebar-width: 248px;
+  --sidebar-collapsed-width: 68px;
+  --header-height: 60px;
+  --mobile-header-height: 56px;
+  --mobile-bottom-nav-height: 64px;
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --page-padding: 24px;
+  --touch-target: 44px;
+
+  /* Radii */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 10px;
+
+  /* Elevation (Minimal Enterprise) */
+  --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.03);
+  --shadow-md: 0 4px 12px rgba(15, 23, 42, 0.08);
+  --shadow-drawer: -6px 0 24px rgba(15, 23, 42, 0.12);
+  --shadow-modal: 0 16px 40px rgba(15, 23, 42, 0.18);
+
+  /* Transitions */
+  --transition-fast: 140ms ease;
+  --transition-base: 180ms ease;
+}

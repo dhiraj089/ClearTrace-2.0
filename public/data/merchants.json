@@ -1,0 +1,222 @@
+[
+  {
+    "merchant_uuid": "MER001",
+    "merchant_name": "Amazon Seller Services",
+    "merchant_category": "E-Commerce",
+    "merchant_rating": 4.9,
+    "is_verified": true,
+    "merchant_upi_id": "amazon@okhdfcbank",
+    "merchant_bank_name": "Punjab National Bank",
+    "merchant_city": "Vadodara",
+    "merchant_state": "Gujarat"
+  },
+  {
+    "merchant_uuid": "MER002",
+    "merchant_name": "Flipkart Internet",
+    "merchant_category": "E-Commerce",
+    "merchant_rating": 3.0,
+    "is_verified": true,
+    "merchant_upi_id": "flipkart@oksbi",
+    "merchant_bank_name": "State Bank of India",
+    "merchant_city": "Indore",
+    "merchant_state": "Madhya Pradesh"
+  },
+  {
+    "merchant_uuid": "MER003",
+    "merchant_name": "Swiggy Delivery",
+    "merchant_category": "Food & Dining",
+    "merchant_rating": 3.6,
+    "is_verified": true,
+    "merchant_upi_id": "swiggy@okicici",
+    "merchant_bank_name": "Yes Bank",
+    "merchant_city": "Jaipur",
+    "merchant_state": "Rajasthan"
+  },
+  {
+    "merchant_uuid": "MER004",
+    "merchant_name": "Zomato Online",
+    "merchant_category": "Food & Dining",
+    "merchant_rating": 4.2,
+    "is_verified": true,
+    "merchant_upi_id": "zomato@paytm",
+    "merchant_bank_name": "Axis Bank",
+    "merchant_city": "Patna",
+    "merchant_state": "Bihar"
+  },
+  {
+    "merchant_uuid": "MER005",
+    "merchant_name": "BigBasket Daily",
+    "merchant_category": "Grocery",
+    "merchant_rating": 4.4,
+    "is_verified": true,
+    "merchant_upi_id": "bigbasket@kotak",
+    "merchant_bank_name": "ICICI Bank",
+    "merchant_city": "Vadodara",
+    "merchant_state": "Gujarat"
+  },
+  {
+    "merchant_uuid": "MER006",
+    "merchant_name": "PhonePe Merchant",
+    "merchant_category": "Digital Wallet",
+    "merchant_rating": 4.4,
+    "is_verified": true,
+    "merchant_upi_id": "phonepe@ibl",
+    "merchant_bank_name": "ICICI Bank",
+    "merchant_city": "Pune",
+    "merchant_state": "Maharashtra"
+  },
+  {
+    "merchant_uuid": "MER007",
+    "merchant_name": "Myntra Fashion",
+    "merchant_category": "Fashion",
+    "merchant_rating": 3.1,
+    "is_verified": true,
+    "merchant_upi_id": "myntra@oksbi",
+    "merchant_bank_name": "State Bank of India",
+    "merchant_city": "Indore",
+    "merchant_state": "Madhya Pradesh"
+  },
+  {
+    "merchant_uuid": "MER008",
+    "merchant_name": "Reliance Digital",
+    "merchant_category": "Electronics",
+    "merchant_rating": 3.4,
+    "is_verified": true,
+    "merchant_upi_id": "reliance@kotak",
+    "merchant_bank_name": "Yes Bank",
+    "merchant_city": "Kochi",
+    "merchant_state": "Kerala"
+  },
+  {
+    "merchant_uuid": "MER009",
+    "merchant_name": "DMart Ready",
+    "merchant_category": "Grocery",
+    "merchant_rating": 4.5,
+    "is_verified": true,
+    "merchant_upi_id": "dmart@okaxis",
+    "merchant_bank_name": "Federal Bank",
+    "merchant_city": "Chennai",
+    "merchant_state": "Tamil Nadu"
+  },
+  {
+    "merchant_uuid": "MER010",
+    "merchant_name": "Uber India",
+    "merchant_category": "Transport",
+    "merchant_rating": 4.2,
+    "is_verified": true,
+    "merchant_upi_id": "uber@ybl",
+    "merchant_bank_name": "State Bank of India",
+    "merchant_city": "Hyderabad",
+    "merchant_state": "Telangana"
+  },
+  {
+    "merchant_uuid": "MER011",
+    "merchant_name": "Ola Cabs",
+    "merchant_category": "Transport",
+    "merchant_rating": 4.0,
+    "is_verified": true,
+    "merchant_upi_id": "ola@upi",
+    "merchant_bank_name": "Canara Bank",
+    "merchant_city": "Delhi",
+    "merchant_state": "Delhi"
+  },
+  {
+    "merchant_uuid": "MER012",
+    "merchant_name": "BookMyShow",
+    "merchant_category": "Entertainment",
+    "merchant_rating": 4.3,
+    "is_verified": true,
+    "merchant_upi_id": "bookmyshow@ybl",
+    "merchant_bank_name": "Union Bank of India",
+    "merchant_city": "Hyderabad",
+    "merchant_state": "Telangana"
+  },
+  {
+    "merchant_uuid": "MER013",
+    "merchant_name": "MakeMyTrip",
+    "merchant_category": "Travel",
+    "merchant_rating": 3.4,
+    "is_verified": true,
+    "merchant_upi_id": "makemytrip@oksbi",
+    "merchant_bank_name": "Canara Bank",
+    "merchant_city": "Kolkata",
+    "merchant_state": "West Bengal"
+  },
+  {
+    "merchant_uuid": "MER014",
+    "merchant_name": "IRCTC",
+    "merchant_category": "Travel",
+    "merchant_rating": 4.7,
+    "is_verified": true,
+    "merchant_upi_id": "irctc@ybl",
+    "merchant_bank_name": "Canara Bank",
+    "merchant_city": "Patna",
+    "merchant_state": "Bihar"
+  },
+  {
+    "merchant_uuid": "MER015",
+    "merchant_name": "Jio Recharge",
+    "merchant_category": "Telecom",
+    "merchant_rating": 4.3,
+    "is_verified": true,
+    "merchant_upi_id": "jio@paytm",
+    "merchant_bank_name": "Axis Bank",
+    "merchant_city": "Indore",
+    "merchant_state": "Madhya Pradesh"
+  },
+  {
+    "merchant_uuid": "MER016",
+    "merchant_name": "Paytm Mall",
+    "merchant_category": "E-Commerce",
+    "merchant_rating": 3.5,
+    "is_verified": true,
+    "merchant_upi_id": "paytm@okaxis",
+    "merchant_bank_name": "Yes Bank",
+    "merchant_city": "Delhi",
+    "merchant_state": "Delhi"
+  },
+  {
+    "merchant_uuid": "MER017",
+    "merchant_name": "Meesho Seller",
+    "merchant_category": "E-Commerce",
+    "merchant_rating": 4.6,
+    "is_verified": true,
+    "merchant_upi_id": "meesho@okhdfcbank",
+    "merchant_bank_name": "Federal Bank",
+    "merchant_city": "Jaipur",
+    "merchant_state": "Rajasthan"
+  },
+  {
+    "merchant_uuid": "MER018",
+    "merchant_name": "Nykaa Beauty",
+    "merchant_category": "Beauty & Health",
+    "merchant_rating": 4.4,
+    "is_verified": true,
+    "merchant_upi_id": "nykaa@okaxis",
+    "merchant_bank_name": "Canara Bank",
+    "merchant_city": "Chandigarh",
+    "merchant_state": "Punjab"
+  },
+  {
+    "merchant_uuid": "MER019",
+    "merchant_name": "1mg Pharmacy",
+    "merchant_category": "Healthcare",
+    "merchant_rating": 3.1,
+    "is_verified": false,
+    "merchant_upi_id": "1mg@paytm",
+    "merchant_bank_name": "HDFC Bank",
+    "merchant_city": "Coimbatore",
+    "merchant_state": "Tamil Nadu"
+  },
+  {
+    "merchant_uuid": "MER020",
+    "merchant_name": "BigDeal Electronics",
+    "merchant_category": "Electronics",
+    "merchant_rating": 5.0,
+    "is_verified": true,
+    "merchant_upi_id": "bigdeal@kotak",
+    "merchant_bank_name": "Yes Bank",
+    "merchant_city": "Kochi",
+    "merchant_state": "Kerala"
+  }
+]
