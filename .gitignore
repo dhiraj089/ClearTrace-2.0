@@ -31,6 +31,7 @@ __pycache__/
 *.py[cod]
 _cleartrace_legacy_backup/
 _cleartrace_v2_pre_release_backup/
+intro-references/
 
 # Editor & OS Artifacts
 .vscode/*

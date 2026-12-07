@@ -18,8 +18,8 @@ This document records the actual verification commands, build outputs, dataset i
 
 | Check | Command | Result | Notes |
 | :--- | :--- | :---: | :--- |
-| **Linting** | `npm run lint` | **PASS** | `eslint .` exited with code `0` (0 errors, 0 warnings) |
-| **Production Build** | `npm run build` | **PASS** | `vite build` transformed 2,003 modules in `5.74s` with code-split chunks (`dist/`) |
+| **Linting** | `npm run lint` | **PASS** | `eslint .` exited with code `0` (0 errors, 0 warnings); ignores `dist`, `.vite`, `venv` |
+| **Production Build** | `npm run build` | **PASS** | `vite build` transformed 2,005 modules in `5.58s` with code-split chunks (`dist/`) including `ClearTraceIntro` |
 | **Dependency Tree Integrity** | `npm ls --depth=0` | **PASS** | All 8 runtime dependencies and 13 dev dependencies resolved cleanly |
 | **Dataset & Fraud Engine Verification** | Node ESM execution of `analyzeAllCustomers()` against `public/data/*.json` | **PASS** | Verified exact counts: 40 customers (36 active), 20 merchants, 80 transactions (`₹16,36,519.33`), 11 flagged txns, 4 critical accounts, `₹5,79,853.49` at risk, 15 cheques |
 | **Secret & Legacy Artifact Scan** | Regex scan across all 61 source/config/data text files | **PASS** | 0 API keys, 0 passwords, 0 tokens, 0 private keys, 0 `.env`/`.db`/`.py` files in tracked tree |
@@ -33,6 +33,7 @@ This document records the actual verification commands, build outputs, dataset i
 
 All primary application routes were served via `vite preview` and visually verified in both desktop and mobile viewports:
 
+- **Animated Launch Intro (`ClearTraceIntro`):** Verified 15-second animation sequence, `Skip Intro →` button / `Escape` dismissal, `sessionStorage` (`cleartrace_intro_seen`) once-per-session gating, automatic fade transition to `/`, and clickable developer portfolio link (`https://dhirajjadhavportfolio.vercel.app/`).
 - `/` — Dashboard (KPI cards, Anomaly Type Distribution bar chart, Risk Severity Distribution doughnut chart, Recent Transactions, Top Risk Accounts, mobile overview + suspicious activity)
 - `/history` — Transaction History (Transactions ledger, Customer records, Investigation action logs)
 - `/customer_summary?cust_id=CUST004` — Customer Investigation (Simran Malhotra — CRITICAL risk, heuristic score `88/100`, 5 rule hits, simulated controls, risk evidence breakdown)

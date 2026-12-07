@@ -20,6 +20,7 @@ All notable changes to ClearTrace are documented in this file.
 - **Customer Investigation Workspace:** Added a full customer directory and individual investigation workspace with expected-vs-observed anomaly evidence, heuristic score breakdown, chronological timeline, customer analytics, confirmation modals for simulated actions, and live rule-based summaries.
 - **Browser-Side Cheque Intelligence:** Replaced server-side OCR with client-side `tesseract.js` extraction, live progress and confidence reporting, 15 synthetic cheque samples, editable fields, and real-time local synthetic dataset cross-checks.
 - **Local Investigation Assistant:** Built a deterministic, dataset-backed local query assistant (`chatbotService.js`) with persistent chat history and direct investigation deep-links (requiring no external AI API).
+- **15-Second Animated Introduction:** Added a responsive, session-gated launch overlay (`src/components/intro/ClearTraceIntro.jsx`, `ClearTraceIntro.css`) depicting the Detect → Analyze → Investigate → Protect workflow, with a **Skip Intro →** button (`Escape` shortcut), automatic transition to the Dashboard, `sessionStorage` replay control (`cleartrace_intro_seen`), and a clickable developer portfolio link (`https://dhirajjadhavportfolio.vercel.app/`).
 
 ### Security & Deployment Readiness
 

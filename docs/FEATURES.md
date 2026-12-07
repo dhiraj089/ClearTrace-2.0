@@ -1,6 +1,20 @@
 # ClearTrace 2.0 — Feature Reference
 
-This document lists all verified, implemented features in ClearTrace 2.0 across its six workspaces. Planned enhancements that are not yet implemented are explicitly excluded from this list and documented in the README roadmap.
+This document lists all verified, implemented features in ClearTrace 2.0 across its animated launch introduction and six core workspaces. Planned enhancements that are not yet implemented are explicitly excluded from this list and documented in the README roadmap.
+
+---
+
+## 0. Animated Launch Introduction (`ClearTraceIntro`)
+
+- **15-Second Storyboarded Sequence (`src/components/intro/ClearTraceIntro.jsx`):**
+  - Streams sample UPI transactions while animating KPI counters and a miniature Transaction Network preview.
+  - Highlights a synthetic anomalous transfer (`Simran Malhotra`, `CUST021`, `₹4,85,000.00`), runs a rule-screening sweep, reveals triggered anomaly chips (`High Amount`, `Exceeds Balance`, `Device Mismatch`, `Location Mismatch`), previews the Customer Investigation card (`96 / 100` heuristic score), stamps the transfer `BLOCKED`, and resolves to the ClearTrace shield and brand lockup (**Detect. Analyze. Investigate. Protect.**).
+- **Skip & Transition Controls:**
+  - Persistent **Skip Intro →** button in the top-right corner and `Escape` keyboard shortcut immediately dismiss the overlay.
+  - Automatically fades out at `15.0s` into the main Dashboard (`/`) and records `cleartrace_intro_seen = "true"` in `window.sessionStorage` so subsequent route navigations in the same session do not replay the intro.
+- **Developer Portfolio Link:**
+  - Final lockup includes a clickable attribution link (`Created by Dhiraj Jadhav`) opening `https://dhirajjadhavportfolio.vercel.app/` in a new tab (`rel="noopener noreferrer"`). Hovering or focusing the link pauses auto-dismissal so visitors can click without interruption.
+- **Responsive Design:** Adapts cleanly across desktop/laptop and mobile viewports using fluid typography, safe-area insets, and responsive grid breakpoints.
 
 ---
 

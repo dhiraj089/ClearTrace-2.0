@@ -34,7 +34,8 @@ ClearTrace originated as a hackathon prototype built for **Dataweb Hackathon 202
 
 ## Key Features
 
-- **Dashboard & Investigation Insights (`/`)**: Executive KPI cards (Flagged Transactions, Critical Risk Accounts, Total Transactions, Total Amount at Risk), Anomaly Type Distribution bar chart, Risk Severity Distribution doughnut chart, mobile Daily Transaction Trend line chart, searchable/filterable Recent Transactions table with inspection drawer, and Top Risk Accounts list.
+- **15-Second Animated Introduction (`ClearTraceIntro`)**: Session-gated launch experience illustrating live UPI screening through a four-stage narrative (**Detect → Analyze → Investigate → Protect**), complete with animated KPI counters, rule-trigger highlights, a miniature network cut animation, a persistent **Skip Intro →** button (`Escape` key supported), automatic fade transition into the Dashboard, and a clickable developer portfolio link ([dhirajjadhavportfolio.vercel.app](https://dhirajjadhavportfolio.vercel.app/)).
+- **Dashboard & Investigation Insights (`/`)**: Executive KPI cards (Flagged Transactions, Critical Risk Accounts, Total Transactions, Total Amount at Risk), Anomaly Type Distribution bar chart, Risk Severity Distribution doughnut chart, mobile Transaction Activity Trend filled line/area chart, searchable/filterable Recent Transactions table with inspection drawer, and Top Risk Accounts list.
 - **Transaction History (`/history`)**: Tabbed ledger covering Transactions (search, status/risk/date filters, column sorting, pagination, detail drawer), Customer Records (with direct simulated card/account actions), and chronological Investigation Activity Logs.
 - **Customer Investigation (`/customer_summary`, `/investigate`)**: Searchable customer directory and individual investigation workspace featuring baseline account telemetry, expected-vs-observed rule evidence, 0–100 heuristic score with formula breakdown, chronological timeline, customer analytics, live rule-based summaries, officer notes, and confirmation-gated simulated card blocks, account freezes, and review toggles.
 - **Transaction Network Intelligence (`/upi-graph`, `/transaction-network`)**: Interactive ReactFlow graph with Customer Network (radial ego-network + 2-hop expansion), Suspicious Network, and Full Network (clustered force-relaxed) modes, directed flow aggregation, logarithmic stroke scaling, search and multi-attribute filters, MiniMap, fullscreen mode, and contextual Investigation Panel.
@@ -231,6 +232,7 @@ ClearTrace-2.0/
 │   └── data/                       # customers, merchants, transactions, cheques JSON
 ├── src/
 │   ├── components/
+│   │   ├── intro/                  # 15-second animated launch intro overlay
 │   │   ├── investigate/            # Customer investigation modules
 │   │   ├── layout/                 # Desktop & mobile adaptive navigation shells
 │   │   ├── network/                # ReactFlow custom nodes, edges & panels
@@ -359,7 +361,8 @@ npm run dev -- --host 0.0.0.0
 
 ## Author
 
-**Dhiraj Karbhari Jadhav**  
+**Dhiraj Jadhav**  
+Portfolio: [https://dhirajjadhavportfolio.vercel.app/](https://dhirajjadhavportfolio.vercel.app/)  
 GitHub: [https://github.com/dhiraj089](https://github.com/dhiraj089)
 
 ---

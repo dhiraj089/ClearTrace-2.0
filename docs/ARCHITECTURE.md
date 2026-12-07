@@ -56,9 +56,11 @@ flowchart TB
 
 ---
 
-## 2. Routing & Code Splitting
+## 2. Routing, Intro Overlay & Code Splitting
 
-Routing is configured in `src/App.jsx` using `react-router-dom` (`BrowserRouter`). The primary Dashboard loads eagerly, while secondary and heavy workspaces (`History`, `Investigate`, `Chatbot`, `Cheques`, `UpiGraph`) are code-split via `React.lazy()` and `Suspense` for fast initial load on desktop and mobile.
+Routing is configured in `src/App.jsx` using `react-router-dom` (`BrowserRouter`). On a fresh browser session (`window.sessionStorage.getItem('cleartrace_intro_seen') !== 'true'`), `App.jsx` mounts the full-viewport `ClearTraceIntro` overlay (`src/components/intro/ClearTraceIntro.jsx`) above the router; upon completing its 15-second sequence or clicking **Skip Intro →** (`Escape`), it persists the session flag and transitions seamlessly into the underlying Dashboard without modifying any workspace routes.
+
+The primary Dashboard loads eagerly, while secondary and heavy workspaces (`History`, `Investigate`, `Chatbot`, `Cheques`, `UpiGraph`) are code-split via `React.lazy()` and `Suspense` for fast initial load on desktop and mobile.
 
 | Route | Component | Purpose |
 | :--- | :--- | :--- |

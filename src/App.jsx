@@ -1,9 +1,10 @@
-import { lazy, Suspense } from 'react';
+import { lazy, Suspense, useState } from 'react';
 import { BrowserRouter, Routes, Route, Link } from 'react-router-dom';
 import { ShieldAlert, ArrowLeft } from 'lucide-react';
 import AppLayout from './components/layout/AppLayout';
 import Dashboard from './pages/Dashboard';
 import { LoadingState } from './components/ui';
+import ClearTraceIntro from './components/intro/ClearTraceIntro';
 
 // Lazy-load secondary & heavy workspaces for fast mobile startup
 const History = lazy(() => import('./pages/History'));
@@ -59,25 +60,49 @@ function NotFoundPage() {
   );
 }
 
+const INTRO_SEEN_KEY = 'cleartrace_intro_seen';
+
+function shouldShowIntro() {
+  try {
+    return window.sessionStorage.getItem(INTRO_SEEN_KEY) !== 'true';
+  } catch {
+    return true;
+  }
+}
+
 function App() {
+  const [showIntro, setShowIntro] = useState(shouldShowIntro);
+
+  const handleIntroComplete = () => {
+    try {
+      window.sessionStorage.setItem(INTRO_SEEN_KEY, 'true');
+    } catch {
+      // Ignore storage errors in restricted browser contexts
+    }
+    setShowIntro(false);
+  };
+
   return (
-    <BrowserRouter>
-      <AppLayout>
-        <Suspense fallback={<LoadingState message="Loading workspace..." />}>
-          <Routes>
-            <Route path="/" element={<Dashboard />} />
-            <Route path="/chatbot" element={<Chatbot />} />
-            <Route path="/history" element={<History />} />
-            <Route path="/cheques" element={<Cheques />} />
-            <Route path="/upi-graph" element={<UpiGraph />} />
-            <Route path="/transaction-network" element={<UpiGraph />} />
-            <Route path="/customer_summary" element={<Investigate />} />
-            <Route path="/investigate" element={<Investigate />} />
-            <Route path="*" element={<NotFoundPage />} />
-          </Routes>
-        </Suspense>
-      </AppLayout>
-    </BrowserRouter>
+    <>
+      {showIntro && <ClearTraceIntro onComplete={handleIntroComplete} />}
+      <BrowserRouter>
+        <AppLayout>
+          <Suspense fallback={<LoadingState message="Loading workspace..." />}>
+            <Routes>
+              <Route path="/" element={<Dashboard />} />
+              <Route path="/chatbot" element={<Chatbot />} />
+              <Route path="/history" element={<History />} />
+              <Route path="/cheques" element={<Cheques />} />
+              <Route path="/upi-graph" element={<UpiGraph />} />
+              <Route path="/transaction-network" element={<UpiGraph />} />
+              <Route path="/customer_summary" element={<Investigate />} />
+              <Route path="/investigate" element={<Investigate />} />
+              <Route path="*" element={<NotFoundPage />} />
+            </Routes>
+          </Suspense>
+        </AppLayout>
+      </BrowserRouter>
+    </>
   );
 }
 
