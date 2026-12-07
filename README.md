@@ -4,7 +4,15 @@
 
 A responsive banking fraud investigation platform featuring rule-based anomaly detection, interactive transaction networks, customer risk analysis, browser-side cheque OCR, and a local investigation assistant.
 
----
+## Live Demo
+
+Experience ClearTrace 2.0 directly in your browser.
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-ClearTrace_2.0-142B45?style=for-the-badge&logo=vercel&logoColor=white)](https://clear-trace-2-0.vercel.app/)
+
+**Website:** https://clear-trace-2-0.vercel.app/
+
+The application supports both desktop and mobile devices, with a responsive interface and a 15-second animated introduction.
 
 ## Project Overview
 
