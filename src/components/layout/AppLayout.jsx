@@ -6,6 +6,7 @@ import MobileHeader from './MobileHeader';
 import MobileBottomNav from './MobileBottomNav';
 import MobileMoreMenu from './MobileMoreMenu';
 import MobileSearchSheet from './MobileSearchSheet';
+import DeveloperCredit from '../branding/DeveloperCredit';
 import useViewport from '../../hooks/useViewport';
 import { getDashboardOverview } from '../../services/investigationService';
 
@@ -69,7 +70,12 @@ export default function AppLayout({ children }) {
           onOpenSearch={() => setMobileSearchOpen(true)}
           onOpenMore={() => setMoreOpen(true)}
         />
-        <div className="ct-mobile-main">{children}</div>
+        <div className="ct-mobile-main">
+          {children}
+          <footer className="ct-app-footer is-mobile" aria-label="Developer attribution">
+            <DeveloperCredit />
+          </footer>
+        </div>
         <MobileBottomNav
           onOpenMore={() => setMoreOpen(true)}
           moreOpen={moreOpen}
@@ -93,6 +99,9 @@ export default function AppLayout({ children }) {
       <div className="ct-main-area">
         <Header onOpenMobileNav={() => setTabletDrawerOpen(true)} />
         {children}
+        <footer className="ct-app-footer" aria-label="Developer attribution">
+          <DeveloperCredit />
+        </footer>
       </div>
     </div>
   );

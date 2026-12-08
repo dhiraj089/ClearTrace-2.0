@@ -59,32 +59,16 @@
   top: calc(env(safe-area-inset-top, 0px) + 14px);
   z-index: 4;
   display: flex;
-  align-items: center;
-  gap: 10px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
 }
 
-.ct-intro-lgi {
-  width: 38px;
-  height: 38px;
-  border-radius: 10px;
-  background: var(--cti-red-bg);
-  border: 1px solid var(--cti-red-border);
-  display: grid;
-  place-items: center;
-  flex-shrink: 0;
-}
-
-.ct-intro-lgt b {
+.ct-intro-logo-sub {
   display: block;
-  font: 800 15px/1.15 var(--cti-sans);
-  letter-spacing: 0.04em;
-  color: var(--cti-navy);
-}
-
-.ct-intro-lgt small {
-  display: block;
-  font: 500 11px/1.25 var(--cti-sans);
+  font: 500 10.5px/1.2 var(--cti-sans);
   color: var(--cti-mut);
+  padding-left: 2px;
 }
 
 .ct-intro-skip {
@@ -667,8 +651,44 @@
 }
 
 .ct-intro.ct-intro-fin .ct-intro-shield {
-  top: 33%;
-  transform: translate(-50%, -50%) scale(0.8);
+  top: 32%;
+  transform: translate(-50%, -50%) scale(0.7);
+  opacity: 0;
+  transition:
+    transform 0.7s cubic-bezier(0.4, 0, 0.2, 1),
+    opacity 0.55s ease,
+    top 0.75s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ---- Final Official Circular Brand Mark ---- */
+.ct-intro-brand-mark {
+  position: absolute;
+  left: 50%;
+  top: 32%;
+  width: clamp(104px, 18vmin, 152px);
+  height: clamp(104px, 18vmin, 152px);
+  transform: translate(-50%, -50%) scale(0.72);
+  opacity: 0;
+  z-index: 6;
+  pointer-events: none;
+  display: grid;
+  place-items: center;
+  transition:
+    transform 0.85s 0.25s cubic-bezier(0.2, 0.9, 0.2, 1),
+    opacity 0.75s 0.25s ease;
+  filter: drop-shadow(0 12px 24px rgba(20, 43, 69, 0.14));
+}
+
+.ct-intro-brand-mark img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.ct-intro.ct-intro-fin .ct-intro-brand-mark {
+  transform: translate(-50%, -50%) scale(1);
+  opacity: 1;
 }
 
 .ct-intro-shield::after {
@@ -848,21 +868,15 @@
   .ct-intro-logo {
     left: 12px;
     top: calc(env(safe-area-inset-top, 0px) + 12px);
-    gap: 8px;
+    gap: 2px;
   }
 
-  .ct-intro-lgi {
-    width: 34px;
-    height: 34px;
-    border-radius: 8px;
+  .ct-intro-logo .ct-logo-img {
+    height: 24px !important;
   }
 
-  .ct-intro-lgt b {
-    font-size: 13.5px;
-  }
-
-  .ct-intro-lgt small {
-    font-size: 10px;
+  .ct-intro-logo-sub {
+    font-size: 9.5px;
   }
 
   .ct-intro-skip {
@@ -946,12 +960,19 @@
   }
 
   .ct-intro.ct-intro-fin .ct-intro-shield {
-    top: 30%;
-    transform: translate(-50%, -50%) scale(0.75);
+    top: 29%;
+    transform: translate(-50%, -50%) scale(0.68);
+    opacity: 0;
+  }
+
+  .ct-intro-brand-mark {
+    top: 29%;
+    width: clamp(88px, 24vmin, 124px);
+    height: clamp(88px, 24vmin, 124px);
   }
 
   .ct-intro-final {
-    top: 48%;
+    top: 47%;
   }
 }
 

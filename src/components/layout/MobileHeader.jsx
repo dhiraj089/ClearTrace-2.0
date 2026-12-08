@@ -1,5 +1,6 @@
 import { Link, useLocation } from 'react-router-dom';
-import { ShieldCheck, Search } from 'lucide-react';
+import { Search } from 'lucide-react';
+import ClearTraceLogo from '../branding/ClearTraceLogo';
 
 const MOBILE_PAGE_TITLES = {
   '/': 'Dashboard',
@@ -20,11 +21,8 @@ export default function MobileHeader({ onOpenSearch, onOpenMore }) {
   return (
     <header className="ct-mobile-header">
       <Link to="/" className="ct-mobile-brand" aria-label="ClearTrace Home">
-        <div className="ct-mobile-brand-logo" aria-hidden="true">
-          <ShieldCheck size={18} strokeWidth={2.2} />
-        </div>
-        <div className="ct-mobile-brand-text">
-          <span className="ct-mobile-wordmark">CLEARTRACE</span>
+        <div className="ct-mobile-brand-lockup">
+          <ClearTraceLogo variant="full" height={24} alt="ClearTrace" />
           {showPageSubtitle && <span className="ct-mobile-page-label">{pageTitle}</span>}
         </div>
       </Link>

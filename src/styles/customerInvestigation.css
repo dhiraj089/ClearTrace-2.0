@@ -1170,7 +1170,7 @@
 
 @media (max-width: 767px) {
   .ci-workspace {
-    padding: 14px 14px calc(var(--mobile-bottom-nav-height, 64px) + var(--safe-bottom, 0px) + 22px);
+    padding: 14px 14px 20px;
   }
   .ci-dir-title {
     font-size: 21px;

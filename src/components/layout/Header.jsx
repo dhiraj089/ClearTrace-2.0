@@ -1,6 +1,7 @@
 import { useState, useEffect, useMemo, useRef } from 'react';
 import { useLocation, useNavigate } from 'react-router-dom';
 import { Search, X, Menu, ChevronRight, Database } from 'lucide-react';
+import ClearTraceLogo from '../branding/ClearTraceLogo';
 import { getDashboardOverview } from '../../services/investigationService';
 import { loadDataset } from '../../services/dataService';
 
@@ -138,7 +139,10 @@ export default function Header({ onOpenMobileNav }) {
         </button>
 
         <nav className="ct-breadcrumb" aria-label="Breadcrumb">
-          <span className="ct-breadcrumb-root">Fraud Investigation System</span>
+          <span className="ct-breadcrumb-root ct-header-brand-crumb">
+            <ClearTraceLogo variant="symbol" height={18} decorative />
+            <span>ClearTrace</span>
+          </span>
           <ChevronRight size={14} className="ct-breadcrumb-sep" />
           <span className="ct-breadcrumb-current">{pageTitle}</span>
         </nav>

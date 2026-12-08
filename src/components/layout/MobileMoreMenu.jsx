@@ -4,9 +4,10 @@ import {
   MessageSquare,
   ChevronRight,
   Database,
-  ShieldCheck,
 } from 'lucide-react';
 import BottomSheet from '../ui/BottomSheet';
+import ClearTraceLogo from '../branding/ClearTraceLogo';
+import DeveloperCredit from '../branding/DeveloperCredit';
 
 const MORE_ITEMS = [
   {
@@ -92,9 +93,12 @@ export default function MobileMoreMenu({ open, onClose }) {
           </div>
         </div>
 
-        <div style={{ display: 'flex', alignItems: 'center', gap: '6px', fontSize: '11.5px', color: 'var(--color-text-muted)' }}>
-          <ShieldCheck size={13} />
-          <span>Deterministic rule-based investigation workspace</span>
+        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '8px', flexWrap: 'wrap', fontSize: '11.5px', color: 'var(--color-text-muted)' }}>
+          <span style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}>
+            <ClearTraceLogo variant="symbol" height={16} decorative />
+            <span>Deterministic rule-based investigation workspace</span>
+          </span>
+          <DeveloperCredit className="ct-more-dev-credit" />
         </div>
       </div>
     </BottomSheet>

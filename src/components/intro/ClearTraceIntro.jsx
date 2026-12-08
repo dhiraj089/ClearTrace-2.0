@@ -1,4 +1,6 @@
 import { useEffect, useRef } from 'react';
+import ClearTraceLogo from '../branding/ClearTraceLogo';
+import DeveloperCredit from '../branding/DeveloperCredit';
 import './ClearTraceIntro.css';
 
 const SAMPLE_PAYMENTS = [
@@ -425,25 +427,8 @@ export default function ClearTraceIntro({ onComplete }) {
   return (
     <section ref={introRef} className="ct-intro" aria-label="ClearTrace intro">
       <div className="ct-intro-logo">
-        <div className="ct-intro-lgi">
-          <svg
-            width="20"
-            height="22"
-            viewBox="0 0 24 26"
-            fill="none"
-            stroke="#B42318"
-            strokeWidth="2.2"
-            strokeLinejoin="round"
-            aria-hidden="true"
-          >
-            <path d="M12 2l9 3.5V13c0 5-4 8.5-9 11-5-2.5-9-6-9-11V5.5z" />
-            <circle cx="12" cy="11" r="2.6" />
-          </svg>
-        </div>
-        <div className="ct-intro-lgt">
-          <b>CLEARTRACE</b>
-          <small>Fraud Investigation Platform</small>
-        </div>
+        <ClearTraceLogo variant="full" height={30} alt="ClearTrace" />
+        <small className="ct-intro-logo-sub">Fraud Investigation Platform</small>
       </div>
 
       <button
@@ -604,6 +589,10 @@ export default function ClearTraceIntro({ onComplete }) {
         </svg>
       </div>
 
+      <div className="ct-intro-brand-mark" aria-hidden="true">
+        <img src="/branding/cleartrace-symbol.png" alt="" draggable="false" />
+      </div>
+
       <div ref={wordsRef} className="ct-intro-words">
         <span>Detect.</span>
         <span>Analyze.</span>
@@ -612,20 +601,10 @@ export default function ClearTraceIntro({ onComplete }) {
       </div>
 
       <div className="ct-intro-final">
-        <h1>
-          Clear<span>Trace</span>
-        </h1>
+        <h1>ClearTrace</h1>
         <p>Banking Fraud Investigation &amp; Transaction Intelligence Platform</p>
         <p className="ct-intro-by">
-          Created by{' '}
-          <a
-            ref={devLinkRef}
-            href="https://dhirajjadhavportfolio.vercel.app/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Dhiraj Jadhav
-          </a>
+          <DeveloperCredit linkRef={devLinkRef} />
         </p>
       </div>
 

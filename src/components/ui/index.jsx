@@ -1,3 +1,5 @@
+import ClearTraceLogo from '../branding/ClearTraceLogo';
+
 export function PageHeader({ title, subtitle, actions }) {
   return (
     <div className="ct-page-header">
@@ -132,6 +134,7 @@ export function LoadingState({ message = 'Loading local dataset...' }) {
       <div className="ct-page-container">
         <div className="ct-card">
           <div className="ct-loading-state">
+            <ClearTraceLogo variant="symbol" height={38} decorative />
             <div style={{ fontSize: '14px', fontWeight: 600, color: 'var(--color-navy-primary)' }}>
               {message}
             </div>

@@ -1,6 +1,15 @@
+<p align="center">
+  <img src="public/branding/cleartrace-logo.png" alt="ClearTrace Official Logo" width="320" />
+</p>
+
 # ClearTrace 2.0
 
 **Banking Fraud Investigation & Transaction Intelligence Platform**
+
+Developed by [Dhiraj Jadhav](https://dhirajjadhavportfolio.vercel.app/)
+
+- **Live Demo:** [https://clear-trace-2-0.vercel.app/](https://clear-trace-2-0.vercel.app/)
+- **Portfolio:** [https://dhirajjadhavportfolio.vercel.app/](https://dhirajjadhavportfolio.vercel.app/)
 
 A responsive banking fraud investigation platform featuring rule-based anomaly detection, interactive transaction networks, customer risk analysis, browser-side cheque OCR, and a local investigation assistant.
 
@@ -42,7 +51,8 @@ ClearTrace originated as a hackathon prototype built for **Dataweb Hackathon 202
 
 ## Key Features
 
-- **15-Second Animated Introduction (`ClearTraceIntro`)**: Session-gated launch experience illustrating live UPI screening through a four-stage narrative (**Detect → Analyze → Investigate → Protect**), complete with animated KPI counters, rule-trigger highlights, a miniature network cut animation, a persistent **Skip Intro →** button (`Escape` key supported), automatic fade transition into the Dashboard, and a clickable developer portfolio link ([dhirajjadhavportfolio.vercel.app](https://dhirajjadhavportfolio.vercel.app/)).
+- **15-Second Animated Introduction (`ClearTraceIntro`)**: Session-gated launch experience illustrating live UPI screening through a four-stage narrative (**Detect → Analyze → Investigate → Protect**), complete with animated KPI counters, rule-trigger highlights, a miniature network cut animation, a protective shield transition into the official circular ClearTrace brand mark, a persistent **Skip Intro →** button (`Escape` key supported), automatic fade transition into the Dashboard, and clickable developer attribution (**Developed by [Dhiraj Jadhav](https://dhirajjadhavportfolio.vercel.app/)**).
+- **Official Brand Identity & Mobile Web App Icons**: Unified ClearTrace horizontal logo and circular symbol across desktop/collapsed sidebar, headers, loading states, browser favicons, `manifest.webmanifest` (`standalone` display mode), and a 180 × 180 opaque-white `apple-touch-icon.png` for iPhone Home Screen installation via Safari.
 - **Dashboard & Investigation Insights (`/`)**: Executive KPI cards (Flagged Transactions, Critical Risk Accounts, Total Transactions, Total Amount at Risk), Anomaly Type Distribution bar chart, Risk Severity Distribution doughnut chart, mobile Transaction Activity Trend filled line/area chart, searchable/filterable Recent Transactions table with inspection drawer, and Top Risk Accounts list.
 - **Transaction History (`/history`)**: Tabbed ledger covering Transactions (search, status/risk/date filters, column sorting, pagination, detail drawer), Customer Records (with direct simulated card/account actions), and chronological Investigation Activity Logs.
 - **Customer Investigation (`/customer_summary`, `/investigate`)**: Searchable customer directory and individual investigation workspace featuring baseline account telemetry, expected-vs-observed rule evidence, 0–100 heuristic score with formula breakdown, chronological timeline, customer analytics, live rule-based summaries, officer notes, and confirmation-gated simulated card blocks, account freezes, and review toggles.

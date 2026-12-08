@@ -6,11 +6,11 @@ import {
   Network,
   Landmark,
   MessageSquare,
-  ShieldCheck,
   PanelLeftClose,
   PanelLeftOpen,
   Database,
 } from 'lucide-react';
+import ClearTraceLogo from '../branding/ClearTraceLogo';
 
 const NAV_GROUPS = [
   {
@@ -102,12 +102,11 @@ export default function Sidebar({
             title="ClearTrace — Fraud Investigation Platform"
             onClick={onCloseMobile}
           >
-            <div className="ct-brand-logo" aria-hidden="true">
-              <ShieldCheck size={20} strokeWidth={2.2} />
-            </div>
-            {!collapsed && (
-              <div className="ct-brand-text">
-                <span className="ct-brand-wordmark">CLEARTRACE</span>
+            {collapsed ? (
+              <ClearTraceLogo variant="symbol" height={34} alt="ClearTrace" />
+            ) : (
+              <div className="ct-brand-lockup">
+                <ClearTraceLogo variant="full" height={28} alt="ClearTrace" />
                 <span className="ct-brand-sub">Fraud Investigation Platform</span>
               </div>
             )}

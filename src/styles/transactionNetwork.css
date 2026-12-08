@@ -1128,7 +1128,7 @@
 
 /* Mobile Transaction Network Workspace (< 768px) */
 .tn-workspace.is-mobile-tn {
-  padding-bottom: calc(var(--mobile-bottom-nav-height, 64px) + var(--safe-bottom, 0px));
+  padding-bottom: 0;
 }
 
 .tn-workspace.is-mobile-tn.tn-fullscreen {
